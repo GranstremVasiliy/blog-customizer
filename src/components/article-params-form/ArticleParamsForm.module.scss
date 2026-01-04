@@ -1,6 +1,13 @@
+.overlay {
+	position: fixed;
+	inset: 0;
+	z-index: 1;
+}
+
 .container {
 	position: fixed;
 	left: 0;
+	z-index: 2;
 	width: 616px;
 	height: 100%;
 	overflow: scroll;
@@ -16,6 +23,8 @@
 	display: flex;
 	flex-shrink: 0;
 	flex-direction: column;
+	justify-content: space-between;
+	gap: 50px;
 	box-sizing: border-box;
 	width: 616px;
 	height: auto;
@@ -25,8 +34,18 @@
 	border-right: 1px solid #000000;
 }
 
+.formTitle {
+	margin-bottom: 0;
+	color: black;
+	font-weight: 800;
+	font-size: 31px;
+	font-family: 'Open Sans', sans-serif;
+	text-align: start;
+	text-transform: uppercase;
+}
+
 .bottomContainer {
 	display: flex;
 	justify-content: space-between;
-	margin-top: auto;
+	margin-top: 152px;
 }
